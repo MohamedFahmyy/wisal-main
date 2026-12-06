@@ -186,13 +186,13 @@ export const showcaseProducts: ProductItem[] = [
     features: [
       'تأثير طباعة الآلة الكاتبة مع إيقاع الحروف الواقعي',
       'مغلف رقمي بختم شمعي أحمر يفتحه الشريك بيديه',
-      'إمكانية تعديل الرسالة وإضافة صور جديدة في أي وقت',
+      'تعديلين مجانيين بعد التسليم',
       'تشفير وخصوصية تامة لا يطلع عليها إلا من يحمل الرابط',
     ],
     featuresEn: [
       'Real-time typewriter keystroke audio and visual pacing',
       'Digital wax envelope unsealed directly by your partner',
-      'Lifelong capability to edit and add anniversary memories',
+      'Two free edits after delivery',
       'Full encryption and isolated tenant privacy',
     ],
     badge: 'حصري لعهد',
@@ -350,9 +350,9 @@ export const faqList: FAQItem[] = [
     question: 'هل يمكنني إجراء تعديلات على الرابط بعد استلامه؟',
     questionEn: 'Can I make modifications after receiving my link?',
     answer:
-      'نعم بالتأكيد! نوفر مراجعات وتعديلات مجانية لضمان رضاكم التام (تعديل موعد، تغيير موقع، استبدال صورة). كما أن روابط منصة عهد تتيح لك لوحة تحكم لتحديث ذكرياتك وصورك في أي وقت لاحقاً.',
+      'بعد ما تستلم اللينك، ليك تعديلين مجانيين. أي تعديل زيادة بيتحاسب عليه.',
     answerEn:
-      'Absolutely! We offer complimentary revisions to ensure complete satisfaction (updating times, venue pins, swapping photos). Additionally, Ahd romantic sites give you continuous access to update memories whenever you celebrate future milestones.',
+      'After you receive the link, you get two free edits. Any additional edit is paid.',
   },
   {
     id: 'faq6',

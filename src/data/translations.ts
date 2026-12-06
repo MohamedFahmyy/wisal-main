@@ -159,7 +159,7 @@ export const translations = {
         {
           title: 'دعم فني واستشارة احترافية راقية',
           description:
-            'فريق وِصال بجانبكم خطوة بخطوة لمساعدتكم في تنسيق التفاصيل والتعديلات حتى تكتمل فرحتكم.',
+            'فريق وِصال بجانبكم خطوة بخطوة لمساعدتكم في تنسيق التفاصيل، مع تعديلين مجانيين بعد التسليم حتى تكتمل فرحتكم.',
         },
       ],
     },
@@ -420,7 +420,7 @@ export const translations = {
         {
           title: 'White-Glove Concierge Support',
           description:
-            'Our dedicated design concierge is available every step of the way to accommodate adjustments until your event.',
+            'Our dedicated design concierge is available every step of the way to help coordinate your details, with two free edits after delivery.',
         },
       ],
     },

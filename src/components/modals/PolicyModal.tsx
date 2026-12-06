@@ -98,8 +98,8 @@ export const PolicyModal: React.FC<PolicyModalProps> = ({ type, onClose }) => {
               </h4>
               <p>
                 {language === 'ar'
-                  ? 'تبقى روابط دعوات وِصال نشطة طوال فترة المناسبة وبعدها لتخليد الذكرى. روابط منصة عهد دائمة وغير محددة بمدة انتهاء. نوفر تعديلات مجانية لتفاصيل الموعد والمكان.'
-                  : 'WISAL Invitation links remain live throughout and after your celebration. AHD romantic gift links are permanent. Complimentary revisions for dates and venue adjustments are provided.'}
+                  ? 'تبقى روابط دعوات وِصال نشطة طوال فترة المناسبة وبعدها لتخليد الذكرى. روابط منصة عهد دائمة وغير محددة بمدة انتهاء. نوفر تعديلين مجانيين بعد التسليم، وأي تعديل إضافي له تكلفة.'
+                  : 'WISAL Invitation links remain live throughout and after your celebration. AHD romantic gift links are permanent. We include two free edits after delivery, and any additional edit is paid.'}
               </p>
             </>
           )}
